@@ -1,0 +1,8 @@
+name: dart_hoc_tu_co_ban
+description: Repo tự học Dart từ cơ bản đến nâng cao, kèm best practice và bài tập.
+publish_to: 'none'
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  lints: ^3.0.0
